@@ -1,0 +1,18 @@
+{
+  "name": "augmented-assembly",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Experiments in collective decisions with AI representatives and human deliberation",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build --silent && node --test dist/tests/*.test.js",
+    "demo": "npm run build --silent && node scripts/demo.mjs",
+    "vote": "npm run build --silent && node dist/examples/ratification.js",
+    "discussion": "npm run build --silent && node dist/examples/discussion.js"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "typescript": "5.9.3"
+  }
+}
