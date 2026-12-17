@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+exports/
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.tsbuildinfo
+.DS_Store
